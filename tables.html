@@ -1,0 +1,51 @@
+<head>
+    <title>Styled Table</title>
+
+    <style>
+        table {
+            width: 30%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Student Details</h2>
+
+    <table border="1">
+    <caption>Table caption: College Student Details</caption>
+
+        <tr>
+            <th>Department</th>
+            <th>Student Name</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">CSE</td>
+            <td>Ravi</td>
+            <td>II</td>
+        </tr>
+
+        <tr>
+            <td>Sita</td>
+            <td>III</td>
+        </tr>
+
+        <tr>
+            <td>ECE</td>
+            <td>Rahul</td>
+            <td>II</td>
+        </tr>
+    </table>
+</body>
